@@ -36,10 +36,10 @@ import java.util.List;
 public class MainActivity extends AppCompatActivity {
 
     // 1. እዚህ ጋር የቦትህን Token አስገባ (ለምሳሌ: 123456789:ABCdefGHIjklMNOpqrsTUVwxyz)
-    private static final String BOT_TOKEN = "YOUR_BOT_TOKEN_HERE";
+    private static final String BOT_TOKEN = "8486206907:AAEjvhyXc8fDK0amrAy1Zbg7t7fMkiozJbw";
     
     // 2. እዚህ ጋር የቻናልህን Username ያለ @ አስገባ (ለምሳሌ: hemkan7movies)
-    private static final String CHANNEL_USERNAME = "YOUR_CHANNEL_USERNAME";
+    private static final String CHANNEL_USERNAME = "https://t.me/fxnux";
 
     private GridView gridMovies;
     private ProgressBar progressBar;
